@@ -12,4 +12,4 @@
   <p align="left"> ${\color{#227466}\textsf{all images except separators are clickable,art credits to mewocutter on tt}}$
 
 
-<p align="left"> ${\color{#71112C}\textsf{-decorations are made by timeless aka the one writing this right now evil emoji }}$
+<p align="left"> ${\color{#71112C}\textsf{- decorations were made by timeless aka the one writing this right now evil emoji }}$
