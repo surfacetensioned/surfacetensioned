@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=1s8xurnd4stdriuf3fwpfycry&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=1s8xurnd4stdriuf3fwpfycry&cover_image=true&theme=default&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=5ece5a">
+  </a>
+</p>
+
+
 <p align="center"> <img src="https://github.com/surfacetensioned/surfacetensioned/blob/3421e4af825b14841973b3b3aba7902b2b409570/527%20sin%20t%C3%ADtulo_0001-34-02_20261209050847_edit_270930220195606.png" width="900"/> 
 
 
