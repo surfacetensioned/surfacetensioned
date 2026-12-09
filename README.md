@@ -9,5 +9,7 @@
 </a>   <p align="center"> <a href="https://colormytree.me/2026/01JE91HB4TXBMA8BK7H3YW46B4">
   <img src="https://github.com/surfacetensioned/surfacetensioned/blob/71abe935700afc752b9bfe2e1ba41149b2b87a48/527%20sin%20t%C3%ADtulo_0001-34-02_20261209043521_edit_268503193315282.png" width="200">ㅤ 
 
-  <p align="left"> ${\color{#227466}\textsf{all images except banners are clickable,art credits to mewocutter on tt}}$
+  <p align="left"> ${\color{#227466}\textsf{all images except separators are clickable,art credits to mewocutter on tt}}$
 
+
+<p align="left"> ${\color{#71112C}\textsf{-decorations are made by timeless aka the one writing this right now evil emoji }}$
