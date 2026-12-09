@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://github.com/surfacetensioned/surfacetensioned/blob/5468d177553e14cb45b364297a22748044f7186a/527%20sin%20t%C3%ADtulo_0001-34-02_20261209045746_edit_269867061007157.png" width="900"/> 
+<p align="center"> <img src="https://github.com/surfacetensioned/surfacetensioned/blob/ba4c1e59ae95d486a3799aa70ad490356a4e6b3a/537%20sin%20t%C3%ADtulo_20261209051452.png" width="900"/> 
 
 
 </a>   <p align="center"> <a href="https://www.patreon.com/housepanther">
