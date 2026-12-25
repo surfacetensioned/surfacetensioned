@@ -11,6 +11,8 @@
 </a>   <p align="center"> <a href="https://www.patreon.com/housepanther">
   <img src="https://github.com/surfacetensioned/surfacetensioned/blob/ce5b70da4edd977af3a3888435aee6a56b9ecfce/536%20sin%20t%C3%ADtulo_20261209040356_edit_266652655257602.png" width="400">ㅤ 
 
+<p align="center"> <img src="https://github.com/surfacetensioned/surfacetensioned/blob/e31f3fef494315e1f959581ccbd159c2b00b38aa/538%20sin%20t%C3%ADtulo_20261225183428.png" width="700" />
+
 <p align="center"> ${\color{#227466}\textsf{Color}}$ ㅤㅤ ${\color{#227466}\textsf{my}}$ ㅤㅤ ${\color{#5CCC7A}\textsf{tree!}}$
 
 </a>   <p align="center"> <a href="https://colormytree.me/2026/01JE91HB4TXBMA8BK7H3YW46B4">
